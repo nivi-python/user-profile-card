@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>User Profile Card Generator</title>
+<style>
+body { font-family: Arial; background: #f0f0ff; text-align: center; padding: 20px; }
+form { background: white; padding: 20px; border-radius: 15px; display: inline-block; }
+input, textarea { width: 90%; padding: 10px; margin: 8px; border-radius: 8px; border: 1px solid #ccc; }
+button { background: #7c3aed; color: white; padding: 12px 25px; border: none; border-radius: 8px; cursor: pointer; }
+.card { background: white; padding: 20px; border-radius: 15px; display: inline-block; margin-top: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.card img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; }
+.badge { background: #e9d5ff; padding: 5px 12px; border-radius: 20px; }
+</style>
+</head>
+<body>
+<h1>✨ User Profile Card Generator ✨</h1>
+<form method="POST">
+<input type="text" name="name" placeholder="Enter Your Name" required><br>
+<textarea name="bio" placeholder="Enter Your Bio"></textarea><br>
+<input type="text" name="image" placeholder="Paste Image URL"><br>
+<input type="text" name="skill" placeholder="Your Skill - Ex: Python"><br>
+<button type="submit">Generate Card</button>
+</form>
+<br>
+{{CARD}}
+<p>Value from Backend: {{NAME}}</p>
+</body>
+</html>
